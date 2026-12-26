@@ -13,7 +13,7 @@ from google.genai.errors import APIError
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
 
 # کلید تلگرام
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "8762904165:AAHvjS1Enm-nVy9td25EBvnq8lnIoE4r7lw")
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "")
 
 # لیست توکن‌های Gemini (هر تعداد که بخواهید می‌توانید اضافه کنید)
 GEMINI_API_KEYS = [
